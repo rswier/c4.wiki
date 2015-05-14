@@ -1,1 +1,1 @@
-Welcome to the c4 wiki!
+Welcome to c4!
